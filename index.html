@@ -1,0 +1,602 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creamy Glaze — Home Bakery &amp; Cake Shop in Bengaluru</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'star-gold': '#D9822B',
+        'light-primary': '#874700',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A65E18',
+        'light-on-primary-container': '#FFF3EC',
+        'light-secondary': '#3D6848',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#BBEBC3',
+        'light-on-secondary-container': '#416C4C',
+        'light-tertiary': '#005E81',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078A4',
+        'light-on-tertiary-container': '#ECF6FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#211A15',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E6D7CE',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E9',
+        'light-surface-container': '#FAEBE2',
+        'light-surface-container-high': '#F5E5DC',
+        'light-surface-container-highest': '#EFE0D7',
+        'light-on-surface': '#211A15',
+        'light-surface-variant': '#F6DECE',
+        'light-on-surface-variant': '#534438',
+        'light-outline': '#867367',
+        'light-outline-variant': '#D9C2B3',
+        'light-inverse-surface': '#372F29',
+        'light-inverse-on-surface': '#FDEEE5',
+        'light-inverse-primary': '#FFB77E',
+        'dark-primary': '#FFB77E',
+        'dark-on-primary': '#4D2600',
+        'dark-primary-container': '#A65E18',
+        'dark-on-primary-container': '#FFF3EC',
+        'dark-secondary': '#A3D2AB',
+        'dark-on-secondary': '#0B381D',
+        'dark-secondary-container': '#275234',
+        'dark-on-secondary-container': '#95C39D',
+        'dark-tertiary': '#7ED0FF',
+        'dark-on-tertiary': '#00344A',
+        'dark-tertiary-container': '#0078A4',
+        'dark-on-tertiary-container': '#ECF6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120D',
+        'dark-on-background': '#EFE0D7',
+        'dark-surface': '#19120D',
+        'dark-surface-dim': '#19120D',
+        'dark-surface-bright': '#403731',
+        'dark-surface-container-lowest': '#130D08',
+        'dark-surface-container-low': '#211A15',
+        'dark-surface-container': '#261E19',
+        'dark-surface-container-high': '#312823',
+        'dark-surface-container-highest': '#3C332D',
+        'dark-on-surface': '#EFE0D7',
+        'dark-surface-variant': '#534438',
+        'dark-on-surface-variant': '#D9C2B3',
+        'dark-outline': '#A18D7F',
+        'dark-outline-variant': '#534438',
+        'dark-inverse-surface': '#EFE0D7',
+        'dark-inverse-on-surface': '#372F29',
+        'dark-inverse-primary': '#904D03',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '4px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Source Serif 4"', 'sans-serif'],
+        'headline': ['"Source Serif 4"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Bricolage Grotesque"', 'sans-serif'],
+        'label': ['"Bricolage Grotesque"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;family=Source+Serif+4:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <a href="#" class="flex items-center gap-2 text-light-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">bakery_dining</span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Creamy Glaze</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="#gallery" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Gallery</a>
+          <a href="#reviews" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Reviews</a>
+          <a href="#location" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Map &amp; Hours</a>
+        </nav>
+
+        <a href="#location" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Visit us</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- Full-Bleed Hero Banner -->
+      <section class="relative w-full overflow-hidden border-b border-light-outline-variant bg-light-inverse-surface">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZd405e9MGjMa_sm0ks5Xm309VyZ5P4VMXnL_zLgL-JDyN1yBZuxOEK_ckZlJTCn1PHc2S5msb_eZm4LxjE5GPPLftB6QQ9U5WAzPvMS3kVTxYKmpz7rEeOeGVsWIGG24ay-y6bV7G1D5U8PiponXpgaVHKlYMfi9PyT0F1kFco4RbxrvTB6aDmcE9Y5jJHpWKwtnssKTDkdJOQXn2NpLLa8ML6zHQKRSULRJxVZE4UGeV-aUv2-Pfs3WOD_w" alt="Freshly baked cakes, cookies, brownies, and glazed cinnamon rolls from Creamy Glaze" class="absolute inset-0 w-full h-full object-cover">
+        <div class="relative z-10 bg-light-inverse-surface/75">
+          <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
+            <div class="max-w-2xl flex flex-col items-start gap-6">
+              <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-3 py-1 rounded-full">Cake Shop · Carmelaram, Bengaluru</span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-inverse-on-surface text-balance">Handcrafted cakes and warm bakes from our home kitchen.</h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface text-pretty max-w-prose">Small-batch celebration cakes, brownies, and cookies baked fresh in Carmelaram, Bengaluru—made with real butter, rich cocoa, and honest ingredients.</p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#gallery" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">See our bakes</span>
+                </a>
+                <a href="#location" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-5 py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Find us on the map</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-16 md:py-20 border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-5">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Baked in small batches on Sarjapur–Marathahalli Road.
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+              Creamy Glaze started in our home kitchen in Hadosiddapura with a simple goal: to bake fresh, honest cakes and treats for neighbors around Carmelaram and Kaikondrahalli without shortcuts or preservatives.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+              Every cake, brownie box, and cookie batch is made to order using real butter and couverture chocolate. Open until 8:00 PM—stop by for pickup or find us on Google Maps.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex flex-col gap-1">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">5.0 ★ on Google</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Loved by local customers</span>
+              </div>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex flex-col gap-1">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Open Until 8:00 PM</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Carmelaram, Bengaluru</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <figure class="border border-light-outline-variant rounded overflow-hidden bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTBQcsZEsABPnCEa0zCqGDV_CX4bGsSdRmqI4qK96sFwXFt6omfRXXnIU4_jS-bmxTFcino5BxkAd3Ep3eOhCFyWlP5XhmAcXXk60fG-RTC2PCdOVgxbKGVd6i2MCrN_2JRk_qgzudOwgP-hIp2e36JirZ81Szi6YoRpCIReH1ksVcjXAqLL6n1Xek6lbrOjkrP5eByMFuA-EiMDrq3y7clpGdfu2erGWpT2xUofiWu8DenhF1UdJgncVPkrI" alt="Home baker dusting powdered sugar over freshly baked cinnamon rolls on a kitchen counter" class="w-full h-80 md:h-96 object-cover">
+              <figcaption class="px-4 py-3 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between gap-4">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Morning prep in the home kitchen</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">7:30 AM</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery Section -->
+      <section id="gallery" class="py-16 md:py-20 border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Fresh from the oven
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                A look at our weekend favorites. Click any photo to view it up close.
+              </p>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">4 signature bakes</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <button type="button" data-gallery-item data-title="Browned-Butter Chocolate Chip" data-caption="Crisp edges, gooey centers, and flaky sea salt." data-src="../../images/gallery_cookies.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9gYw3vrAQvP4isiOJOUCczMV851-1BU0tI5puJ3i_HXJELGMIsvlvVaJMS09a8m7XOxZyS4-R92swYJc4koeiBUfvZ1_l0YbXfoD29Z2OxaSB_j5Ipcsvh01uBpQRf5fk--sMH8QRRlRFoBJY0ul9tsDfpFHjPVQcy3SBo2lc6skTl9i4qRjVyB-bjLeXYqErmRGbKa0NFcwjHuafdusV-pRUJ7UJQTUd7Ms7NLdblOpwc2ziujsKo50" alt="Stack of browned-butter chocolate chip cookies with flaky sea salt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Browned-Butter Cookies</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dark chocolate &amp; flaky sea salt</span>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-item data-title="Morning Brioche Cinnamon Rolls" data-caption="Soft brioche spirals topped with warm vanilla bean glaze." data-src="../../images/gallery_cinnamon_rolls.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrASg3UeUQIeuCQoJ3zGZYP-6-KQ9MJPar3Vhe6R5dDvNI326uiAA5rVyeCYwjllUlxP5TOaXc6O4x-cGKIzZYchz3iM6tkyvPI9-4tLu8BcmNqgJ-XS_Rn0AY141ylz5o-pPTNE58KNVsm-OBK6aRcXjRSbvqTzdf9NvjPx7oL0q5-oBdLrSLjRaNKiEBlZWAGUZHGJq5ypHI9xsms-xYbO984kiVHubHGd2vb3WK-9B4WdS8nHCui96NF1ZIRaYdJM" alt="Warm brioche cinnamon rolls with vanilla bean glaze in a ceramic baking dish" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Brioche Cinnamon Rolls</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vanilla bean cream cheese glaze</span>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-item data-title="Espresso Fudge Brownies" data-caption="Rich dark cocoa squares with a glossy crackle top." data-src="../../images/gallery_brownies.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY5fnlKR-WN5jrwBNUCvRkPwSVoIDHhVLVC9v7xopAPMUToy1Dh7rfXaLJ7j9NOD3fHc3n-g__60S3Wna96BxdB8QIM4tDPX7LIy4t1n67T2-mdzpSQaBklxSUkQCukwXWIvKkWa8ebwt4nAPX2O8AcnC1bxn-QKqvQCCVVtds2x9b55w95YhbIwgrCWj3fb74T0CBc5IGaIA2BXTn2trZOFtbbiEKTM8uAUEJE909htLwfoR5dnMYKSZo" alt="Crackle-top dark chocolate espresso brownies cut into squares on a plate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Espresso Brownies</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">70% dark chocolate &amp; espresso</span>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-item data-title="Weekend Assortment Box" data-caption="Six curated bakes tied in a kraft box for sharing." data-src="../../images/gallery_bakery_box.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4g7Ci5qkasLPfPViV4596SyT2lSAJuBQG9EbVarnM52gXeiDR5iIIuykC77pQpDIC_q37BAeJJlBCmgnH59PuRz853eVOt8CBMBtruhVQ_NGbox65-38gbj89cg769cCENj3cV-yBOjVv-YyzDNzvID0PjuSfNeLk5iJCnDpy3IWwu0gQW8ZwuOyM4vSvG5tXmwhCYaI2jK62DRgFTpVgwWqlZ8dE-XWKNa-B0mZoBHWa2i73-a1GCGZC2wI" alt="Open kraft bakery box tied with twine filled with assorted cookies and brownies" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+              </div>
+              <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Weekend Tasting Box</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Assorted cookies, bars &amp; rolls</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google Reviews Section -->
+      <section id="reviews" class="py-16 md:py-20 border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Rated 5.0 on Google
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                What customers around Carmelaram and Sarjapur say about Creamy Glaze.
+              </p>
+            </div>
+
+            <a href="https://maps.app.goo.gl/nQmGztKsaStM7YfL9" target="_blank" rel="noopener noreferrer" class="bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container-low rounded px-5 py-3 flex items-center gap-4 self-start md:self-auto transition-colors duration-state-change ease-state-change">
+              <div class="flex items-center gap-1" aria-label="5.0 out of 5 stars">
+                <span class="material-symbols-outlined text-title-lg text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">5.0 / 5.0</span>
+                <span class="font-body text-body-sm text-light-primary" data-design-text-token="body-sm">View on Google Maps →</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Review 1 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Ananya Rao" class="w-10 h-10 rounded-full bg-light-surface-container-high border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+                      <span class="font-label text-label-md" data-design-text-token="label-md">AR</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ananya Rao</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2 weeks ago</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2.5 py-1 rounded-full" data-design-text-token="label-md">Google</span>
+                </header>
+
+                <div class="flex items-center gap-0.5" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;Ordered a celebration cake from Creamy Glaze and it was super fresh, light, and not overly sweet. Everyone at home loved it.&#34;
+                </p>
+              </div>
+            </article>
+
+            <!-- Review 2 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Karthik Menon" class="w-10 h-10 rounded-full bg-light-surface-container-high border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+                      <span class="font-label text-label-md" data-design-text-token="label-md">KM</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Karthik Menon</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1 month ago</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2.5 py-1 rounded-full" data-design-text-token="label-md">Google</span>
+                </header>
+
+                <div class="flex items-center gap-0.5" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;Easily the best home-baked brownies and cookies around Carmelaram. Super convenient pickup right off Sarjapur Road.&#34;
+                </p>
+              </div>
+            </article>
+
+            <!-- Review 3 -->
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-5 h-full">
+              <div class="flex flex-col gap-4">
+                <header class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div data-component-id="avatar-initials" data-component-type="avatar" data-component-variant="initials" role="img" aria-label="Sneha Kulkarni" class="w-10 h-10 rounded-full bg-light-surface-container-high border border-light-outline-variant flex items-center justify-center text-light-primary shrink-0">
+                      <span class="font-label text-label-md" data-design-text-token="label-md">SK</span>
+                    </div>
+                    <div>
+                      <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sneha Kulkarni</h3>
+                      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">3 weeks ago</p>
+                    </div>
+                  </div>
+                  <span class="font-label text-label-md text-light-on-secondary-container bg-light-secondary-container px-2.5 py-1 rounded-full" data-design-text-token="label-md">Google</span>
+                </header>
+
+                <div class="flex items-center gap-0.5" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md text-star-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                  &#34;Everything tastes genuinely homemade with quality ingredients. Their cinnamon rolls and chocolate cake are our weekend go-to.&#34;
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google Map & Pickup Location Section -->
+      <section id="location" class="py-16 md:py-20 bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col gap-8">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Find us on Google Maps
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Located off Sarjapur–Marathahalli Road near Carmelaram and Hadosiddapura in Bengaluru.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            <!-- Pickup Info Card -->
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6">
+              <div class="flex flex-col gap-5">
+                <header class="flex flex-col gap-1 border-b border-light-outline-variant pb-4">
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Creamy Glaze</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sarjapur - Marathahalli Rd, Carmelaram, Hadosiddapura, Kaikondrahalli, Bengaluru, Karnataka 560035</p>
+                </header>
+
+                <div class="flex flex-col gap-4">
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">schedule</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hours</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Open · Closes 8:00 PM</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">location_on</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Google Plus Code</span>
+                      <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">VPX3+X9 Bengaluru, Karnataka</span>
+                    </div>
+                  </div>
+
+                  <div class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">storefront</span>
+                    <div class="flex flex-col">
+                      <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Category</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cake shop · Home bakery</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a href="https://maps.app.goo.gl/nQmGztKsaStM7YfL9" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Open in Google Maps</span>
+              </a>
+            </article>
+
+            <!-- Google Map Visual Card -->
+            <a href="https://maps.app.goo.gl/nQmGztKsaStM7YfL9" target="_blank" rel="noopener noreferrer" aria-label="Open Creamy Glaze location in Google Maps" class="group lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded overflow-hidden relative min-h-[340px] flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="relative flex-1 w-full bg-light-surface-container">
+                <svg viewBox="0 0 800 420" class="w-full h-full object-cover" role="img" aria-label="Neighborhood map showing Creamy Glaze on Sarjapur - Marathahalli Road, Carmelaram, Bengaluru">
+                  <!-- Base map blocks -->
+                  <rect width="800" height="420" fill="#FAEBE2"></rect>
+                  <!-- Area labels -->
+                  <rect x="40" y="36" width="210" height="140" rx="4" fill="#BBEBC3"></rect>
+                  <text x="72" y="112" fill="#254F32" font-family="Bricolage Grotesque, sans-serif" font-size="14" font-weight="600">Kaikondrahalli</text>
+                  <!-- City blocks -->
+                  <rect x="290" y="36" width="210" height="140" rx="4" fill="#FFF8F5"></rect>
+                  <rect x="540" y="36" width="220" height="140" rx="4" fill="#FFF8F5"></rect>
+                  <rect x="40" y="216" width="210" height="164" rx="4" fill="#FFF8F5"></rect>
+                  <rect x="290" y="216" width="210" height="164" rx="4" fill="#FFF8F5"></rect>
+                  <rect x="540" y="216" width="220" height="164" rx="4" fill="#FFF8F5"></rect>
+
+                  <!-- Horizontal road: Sarjapur - Marathahalli Rd -->
+                  <rect x="0" y="182" width="800" height="28" fill="#FFFFFF"></rect>
+                  <line x1="0" y1="182" x2="800" y2="182" stroke="#D9C2B3" stroke-width="1"></line>
+                  <line x1="0" y1="210" x2="800" y2="210" stroke="#D9C2B3" stroke-width="1"></line>
+
+                  <!-- Vertical roads -->
+                  <rect x="256" y="0" width="28" height="420" fill="#FFFFFF"></rect>
+                  <line x1="256" y1="0" x2="256" y2="420" stroke="#D9C2B3" stroke-width="1"></line>
+                  <line x1="284" y1="0" x2="284" y2="420" stroke="#D9C2B3" stroke-width="1"></line>
+
+                  <rect x="506" y="0" width="28" height="420" fill="#FFFFFF"></rect>
+                  <line x1="506" y1="0" x2="506" y2="420" stroke="#D9C2B3" stroke-width="1"></line>
+                  <line x1="534" y1="0" x2="534" y2="420" stroke="#D9C2B3" stroke-width="1"></line>
+
+                  <!-- Street & locality labels -->
+                  <text x="305" y="200" fill="#534438" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600">Sarjapur - Marathahalli Rd</text>
+                  <text x="565" y="200" fill="#534438" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600">Carmelaram</text>
+                  <text x="274" y="330" fill="#534438" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600" transform="rotate(-90 274 330)">Hadosiddapura</text>
+                  <text x="524" y="140" fill="#534438" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600" transform="rotate(-90 524 140)">Carmelaram Rd</text>
+
+                  <!-- Bakery Pin -->
+                  <circle cx="400" cy="176" r="24" fill="#FFDCC3" stroke="#874700" stroke-width="2"></circle>
+                  <circle cx="400" cy="176" r="9" fill="#874700"></circle>
+                </svg>
+
+                <!-- Floating Map Place Card -->
+                <div class="absolute top-4 left-4 bg-light-surface-container-lowest border border-light-outline-variant rounded px-4 py-3 flex flex-col gap-1 max-w-xs">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Creamy Glaze</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Carmelaram, Bengaluru · 5.0 ★</span>
+                  <span class="font-label text-label-md text-light-primary group-hover:underline pt-0.5" data-design-text-token="label-md">Open in Google Maps →</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-8">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 Creamy Glaze · Cake Shop, Bengaluru</span>
+        <div class="flex items-center gap-6">
+          <a href="#about" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">About</a>
+          <a href="#gallery" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Gallery</a>
+          <a href="#reviews" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Reviews</a>
+          <a href="#location" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Map</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="gallery-lightbox" class="hidden fixed inset-0 z-50 bg-light-inverse-surface/80 flex items-center justify-center p-6" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded max-w-xl w-full overflow-hidden flex flex-col">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-light-outline-variant">
+        <h3 id="lightbox-title" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg"></h3>
+        <button id="lightbox-close" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close photo preview" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-light-surface-container">
+        <img id="lightbox-img" src alt class="w-full max-h-[614px] object-cover" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+      </div>
+      <div class="px-5 py-4 border-t border-light-outline-variant">
+        <p id="lightbox-caption" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById('gallery-lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeBtn = document.getElementById('lightbox-close');
+
+      document.querySelectorAll('[data-gallery-item]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          lightboxImg.src = btn.getAttribute('data-src');
+          lightboxImg.alt = btn.getAttribute('data-title');
+          lightboxTitle.textContent = btn.getAttribute('data-title');
+          lightboxCaption.textContent = btn.getAttribute('data-caption');
+          lightbox.classList.remove('hidden');
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.add('hidden');
+      }
+
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+      });
+    })();
+  </script>
+
+
+</body></html>
