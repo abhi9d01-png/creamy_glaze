@@ -171,18 +171,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="#reviews" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Reviews</a>
           <a href="#location" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Map &amp; Hours</a>
         </nav>
-
-        <a href="#location" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
-          <span class="font-label text-label-lg" data-design-text-token="label-lg">Visit us</span>
-        </a>
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="#location" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Visit us</span>
+          </a>
+          <button id="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
       </div>
+      <nav id="mobile-menu" aria-label="Mobile" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-6xl mx-auto px-6 py-3 grid grid-cols-2 gap-2">
+          <a href="#about" class="px-3 py-2 font-label text-label-lg text-light-on-surface-variant">About</a>
+          <a href="#gallery" class="px-3 py-2 font-label text-label-lg text-light-on-surface-variant">Gallery</a>
+          <a href="#reviews" class="px-3 py-2 font-label text-label-lg text-light-on-surface-variant">Reviews</a>
+          <a href="#location" class="px-3 py-2 font-label text-label-lg text-light-on-surface-variant">Map &amp; Hours</a>
+        </div>
+      </nav>
     </header>
 
     <main class="flex-1 flex flex-col">
 
       <!-- Full-Bleed Hero Banner -->
       <section class="relative w-full overflow-hidden border-b border-light-outline-variant bg-light-inverse-surface">
-        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZd405e9MGjMa_sm0ks5Xm309VyZ5P4VMXnL_zLgL-JDyN1yBZuxOEK_ckZlJTCn1PHc2S5msb_eZm4LxjE5GPPLftB6QQ9U5WAzPvMS3kVTxYKmpz7rEeOeGVsWIGG24ay-y6bV7G1D5U8PiponXpgaVHKlYMfi9PyT0F1kFco4RbxrvTB6aDmcE9Y5jJHpWKwtnssKTDkdJOQXn2NpLLa8ML6zHQKRSULRJxVZE4UGeV-aUv2-Pfs3WOD_w" alt="Freshly baked cakes, cookies, brownies, and glazed cinnamon rolls from Creamy Glaze" class="absolute inset-0 w-full h-full object-cover">
+        <img src="photos/hero.svg" alt="Freshly baked cakes, cookies, brownies, and glazed cinnamon rolls from Creamy Glaze" class="absolute inset-0 w-full h-full object-cover">
         <div class="relative z-10 bg-light-inverse-surface/75">
           <div class="max-w-6xl mx-auto px-6 py-20 md:py-28">
             <div class="max-w-2xl flex flex-col items-start gap-6">
@@ -233,7 +245,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <div class="lg:col-span-6">
             <figure class="border border-light-outline-variant rounded overflow-hidden bg-light-surface-container-lowest">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTBQcsZEsABPnCEa0zCqGDV_CX4bGsSdRmqI4qK96sFwXFt6omfRXXnIU4_jS-bmxTFcino5BxkAd3Ep3eOhCFyWlP5XhmAcXXk60fG-RTC2PCdOVgxbKGVd6i2MCrN_2JRk_qgzudOwgP-hIp2e36JirZ81Szi6YoRpCIReH1ksVcjXAqLL6n1Xek6lbrOjkrP5eByMFuA-EiMDrq3y7clpGdfu2erGWpT2xUofiWu8DenhF1UdJgncVPkrI" alt="Home baker dusting powdered sugar over freshly baked cinnamon rolls on a kitchen counter" class="w-full h-80 md:h-96 object-cover">
+              <img src="photos/about.svg" alt="Home baker preparing freshly baked cinnamon rolls on a kitchen counter" class="w-full h-80 md:h-96 object-cover">
               <figcaption class="px-4 py-3 border-t border-light-outline-variant bg-light-surface-container-low flex items-center justify-between gap-4">
                 <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Morning prep in the home kitchen</span>
                 <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">7:30 AM</span>
@@ -259,9 +271,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
-            <button type="button" data-gallery-item data-title="Browned-Butter Chocolate Chip" data-caption="Crisp edges, gooey centers, and flaky sea salt." data-src="../../images/gallery_cookies.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <button type="button" data-gallery-item data-title="Browned-Butter Chocolate Chip" data-caption="Crisp edges, gooey centers, and flaky sea salt." data-src="photos/gallery_cookies.svg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9gYw3vrAQvP4isiOJOUCczMV851-1BU0tI5puJ3i_HXJELGMIsvlvVaJMS09a8m7XOxZyS4-R92swYJc4koeiBUfvZ1_l0YbXfoD29Z2OxaSB_j5Ipcsvh01uBpQRf5fk--sMH8QRRlRFoBJY0ul9tsDfpFHjPVQcy3SBo2lc6skTl9i4qRjVyB-bjLeXYqErmRGbKa0NFcwjHuafdusV-pRUJ7UJQTUd7Ms7NLdblOpwc2ziujsKo50" alt="Stack of browned-butter chocolate chip cookies with flaky sea salt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+                <img src="photos/gallery_cookies.svg" alt="Stack of browned-butter chocolate chip cookies with flaky sea salt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
               </div>
               <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Browned-Butter Cookies</span>
@@ -269,9 +281,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </button>
 
-            <button type="button" data-gallery-item data-title="Morning Brioche Cinnamon Rolls" data-caption="Soft brioche spirals topped with warm vanilla bean glaze." data-src="../../images/gallery_cinnamon_rolls.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <button type="button" data-gallery-item data-title="Morning Brioche Cinnamon Rolls" data-caption="Soft brioche spirals topped with warm vanilla bean glaze." data-src="photos/gallery_cinnamon_rolls.svg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrASg3UeUQIeuCQoJ3zGZYP-6-KQ9MJPar3Vhe6R5dDvNI326uiAA5rVyeCYwjllUlxP5TOaXc6O4x-cGKIzZYchz3iM6tkyvPI9-4tLu8BcmNqgJ-XS_Rn0AY141ylz5o-pPTNE58KNVsm-OBK6aRcXjRSbvqTzdf9NvjPx7oL0q5-oBdLrSLjRaNKiEBlZWAGUZHGJq5ypHI9xsms-xYbO984kiVHubHGd2vb3WK-9B4WdS8nHCui96NF1ZIRaYdJM" alt="Warm brioche cinnamon rolls with vanilla bean glaze in a ceramic baking dish" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+                <img src="photos/gallery_cinnamon_rolls.svg" alt="Warm brioche cinnamon rolls with vanilla bean glaze in a ceramic baking dish" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
               </div>
               <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Brioche Cinnamon Rolls</span>
@@ -279,9 +291,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </button>
 
-            <button type="button" data-gallery-item data-title="Espresso Fudge Brownies" data-caption="Rich dark cocoa squares with a glossy crackle top." data-src="../../images/gallery_brownies.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <button type="button" data-gallery-item data-title="Espresso Fudge Brownies" data-caption="Rich dark cocoa squares with a glossy crackle top." data-src="photos/gallery_brownies.svg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAY5fnlKR-WN5jrwBNUCvRkPwSVoIDHhVLVC9v7xopAPMUToy1Dh7rfXaLJ7j9NOD3fHc3n-g__60S3Wna96BxdB8QIM4tDPX7LIy4t1n67T2-mdzpSQaBklxSUkQCukwXWIvKkWa8ebwt4nAPX2O8AcnC1bxn-QKqvQCCVVtds2x9b55w95YhbIwgrCWj3fb74T0CBc5IGaIA2BXTn2trZOFtbbiEKTM8uAUEJE909htLwfoR5dnMYKSZo" alt="Crackle-top dark chocolate espresso brownies cut into squares on a plate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+                <img src="photos/gallery_brownies.svg" alt="Crackle-top dark chocolate espresso brownies cut into squares on a plate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
               </div>
               <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Espresso Brownies</span>
@@ -289,9 +301,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </button>
 
-            <button type="button" data-gallery-item data-title="Weekend Assortment Box" data-caption="Six curated bakes tied in a kraft box for sharing." data-src="../../images/gallery_bakery_box.jpg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <button type="button" data-gallery-item data-title="Weekend Assortment Box" data-caption="Six curated bakes tied in a kraft box for sharing." data-src="photos/gallery_bakery_box.svg" class="group text-left bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden flex flex-col h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
               <div class="w-full aspect-square overflow-hidden bg-light-surface-container">
-                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4g7Ci5qkasLPfPViV4596SyT2lSAJuBQG9EbVarnM52gXeiDR5iIIuykC77pQpDIC_q37BAeJJlBCmgnH59PuRz853eVOt8CBMBtruhVQ_NGbox65-38gbj89cg769cCENj3cV-yBOjVv-YyzDNzvID0PjuSfNeLk5iJCnDpy3IWwu0gQW8ZwuOyM4vSvG5tXmwhCYaI2jK62DRgFTpVgwWqlZ8dE-XWKNa-B0mZoBHWa2i73-a1GCGZC2wI" alt="Open kraft bakery box tied with twine filled with assorted cookies and brownies" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
+                <img src="photos/gallery_bakery_box.svg" alt="Open kraft bakery box tied with twine filled with assorted cookies and brownies" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter">
               </div>
               <div class="p-4 flex flex-col gap-1 border-t border-light-outline-variant">
                 <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Weekend Tasting Box</span>
@@ -558,7 +570,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
       <div class="bg-light-surface-container">
-        <img id="lightbox-img" src alt class="w-full max-h-[614px] object-cover" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[614px] object-cover" data-stitch-vh="max-h-[614px]===max-h-[60vh]">
       </div>
       <div class="px-5 py-4 border-t border-light-outline-variant">
         <p id="lightbox-caption" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
@@ -573,19 +585,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const lightboxTitle = document.getElementById('lightbox-title');
       const lightboxCaption = document.getElementById('lightbox-caption');
       const closeBtn = document.getElementById('lightbox-close');
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      let lastTrigger = null;
 
       document.querySelectorAll('[data-gallery-item]').forEach(function (btn) {
         btn.addEventListener('click', function () {
+          lastTrigger = btn;
           lightboxImg.src = btn.getAttribute('data-src');
           lightboxImg.alt = btn.getAttribute('data-title');
           lightboxTitle.textContent = btn.getAttribute('data-title');
           lightboxCaption.textContent = btn.getAttribute('data-caption');
           lightbox.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+          closeBtn.focus();
         });
       });
 
       function closeLightbox() {
         lightbox.classList.add('hidden');
+        document.body.classList.remove('overflow-hidden');
+        if (lastTrigger) lastTrigger.focus();
       }
 
       closeBtn.addEventListener('click', closeLightbox);
@@ -594,6 +614,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
       document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+      });
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+        menuToggle.setAttribute('aria-expanded', String(!isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+        mobileMenu.classList.toggle('hidden', isOpen);
+        menuToggle.querySelector('span').textContent = isOpen ? 'menu' : 'close';
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Open navigation menu');
+          menuToggle.querySelector('span').textContent = 'menu';
+          mobileMenu.classList.add('hidden');
+        });
       });
     })();
   </script>

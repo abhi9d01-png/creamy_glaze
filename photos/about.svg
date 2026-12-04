@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <rect width="1000" height="700" fill="#f5e5dc"/>
+  <rect y="520" width="1000" height="180" fill="#b98a64"/>
+  <rect x="120" y="120" width="760" height="400" rx="30" fill="#fff8f5" stroke="#d9c2b3" stroke-width="12"/>
+  <g fill="#d89a60" stroke="#a36d45" stroke-width="10">
+    <circle cx="330" cy="320" r="150"/>
+    <circle cx="650" cy="320" r="150"/>
+  </g>
+  <g fill="#fff4df">
+    <circle cx="330" cy="320" r="70"/>
+    <circle cx="650" cy="320" r="70"/>
+  </g>
+</svg>
